@@ -1,331 +1,116 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Conheça o portfólio de Daniela Menezes Guimarães, Analista de Sistemas Júnior: projetos em Java, Oracle, back-end, APIs e desenvolvimento web." />
-  <meta name="author" content="Daniela Menezes Guimarães" />
-  <meta name="keywords" content="Daniela Menezes Guimarães, Analista de Sistemas Júnior, Desenvolvedora Java Júnior, Java, Oracle Database, desenvolvimento back-end, APIs REST, portfólio" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0b1424" />
-  <link rel="canonical" href="https://portfolio-daniela-weld.vercel.app/" />
-  <link rel="sitemap" type="application/xml" href="https://portfolio-daniela-weld.vercel.app/sitemap.xml" />
-  <meta property="og:title" content="Daniela Menezes Guimarães | Analista de Sistemas Júnior" />
-  <meta property="og:description" content="Projetos de Daniela Menezes Guimarães em Java, Oracle, back-end, APIs e desenvolvimento web." />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="pt_BR" />
-  <meta property="og:site_name" content="Portfólio | Daniela Menezes Guimarães" />
-  <meta property="og:url" content="https://portfolio-daniela-weld.vercel.app/" />
-  <meta property="og:image" content="https://portfolio-daniela-weld.vercel.app/assets/imagens/portfolio-preview.jpg" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Portfólio de Daniela Menezes Guimarães, Analista de Sistemas Júnior" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Daniela Menezes Guimarães | Analista de Sistemas Júnior" />
-  <meta name="twitter:description" content="Projetos em Java, Oracle, back-end, APIs e desenvolvimento web." />
-  <meta name="twitter:image" content="https://portfolio-daniela-weld.vercel.app/assets/imagens/portfolio-preview.jpg" />
-  <title>Daniela Menezes Guimarães | Analista de Sistemas Júnior</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Daniela Menezes Guimarães",
-      "url": "https://portfolio-daniela-weld.vercel.app/",
-      "image": "https://avatars.githubusercontent.com/u/120280682?v=4",
-      "jobTitle": "Analista de Sistemas Júnior",
-      "knowsAbout": ["Java", "Oracle Database", "Análise de Sistemas", "Desenvolvimento back-end", "APIs REST"],
-      "sameAs": [
-        "https://github.com/Daniela912-del",
-        "https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/"
-      ]
-    }
-  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Portfólio de Daniela Menezes Guimarães, Analista de Sistemas Júnior.">
+  <title>Daniela Menezes Guimarães | Portfólio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <header>
-    <div class="container">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Daniela Menezes, início">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 10 19 2 36 10 36 29 20 38 3 29Z M3 10 20 19 36 10 M20 19V38 M9 15 15 18V27L9 24Z M24 23 31 19V24L24 28Z"/></svg>
+        <span>Daniela <strong>Menezes</strong></span>
+      </a>
       <nav aria-label="Navegação principal">
-        <a class="brand" href="#top">Daniela<span>.</span></a>
-        <div class="nav-links">
-          <a href="#sobre">Sobre</a>
-          <a href="#habilidades">Habilidades</a>
-          <a href="#projetos">Projetos</a>
-          <a href="#formacao">Formação</a>
-          <a href="#contato">Contato</a>
-        </div>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#curriculo">Currículo</a>
+        <a href="#contato">Contato</a>
       </nav>
     </div>
   </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow"><span class="dot"></span> Analista de Sistemas Júnior </div>
-          <img class="profile-photo" src="https://avatars.githubusercontent.com/u/120280682?v=4" alt="Foto de perfil da Daniela no GitHub" />
-          <h1>Daniela Menezes <span class="gradient">Guimarães</span></h1>
-          <p>
-            Sou formada em Análise e Desenvolvimento de Sistemas, proativa e colaborativa. Gosto de criar soluções e aprender com novos desafios em tecnologia.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projetos">Ver projetos</a>
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a class="btn btn-secondary" href="https://github.com/Daniela912-del" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="btn btn-secondary" href="assets/documentos/curriculo-daniela-menezes.pdf" target="_blank" rel="noreferrer">Baixar currículo</a>
+  <main id="conteudo">
+    <section class="hero" id="inicio">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <h1>Daniela Menezes <em>Guimarães</em></h1>
+          <p class="role">Analista de Sistemas Júnior</p>
+          <p class="intro">Sou tecnóloga em Análise e Desenvolvimento de Sistemas e tenho interesse em criar soluções que facilitem o dia a dia das pessoas. Nos meus projetos, utilizo Java, Spring Boot e SQL para desenvolver sistemas e APIs REST a partir de requisitos de negócio. Também uso Docker para containerizar aplicações.</p>
+          <div class="actions">
+            <a class="button" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
+            <a class="button" href="#curriculo">Currículo <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-
+        <div class="portrait-wrap">
+          <div class="portrait-stage" id="portrait-stage">
+            <div class="portrait" id="portrait"><img src="daniela.jpg" alt="Foto de Daniela Menezes Guimarães"></div>
+          </div>
+          <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">✦ Animar moldura</button>
+        </div>
       </div>
     </section>
-
-    <section id="sobre">
+    <section class="section" id="sobre">
       <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">01 · Sobre mim</div>
-          <h2>Organização e atenção aos detalhes.</h2>
-          <p>Minha formação inclui fundamentos de análise de requisitos, modelagem de sistemas, SQL, APIs REST, testes e desenvolvimento web.</p>
-        </div>
-
+        <div class="section-title"><span>01 / PERFIL</span><h2>Sobre mim</h2></div>
         <div class="about-grid">
           <div class="panel">
-            <p>
-              Minha experiência como técnica de enfermagem fortaleceu minha responsabilidade, agilidade e capacidade de trabalhar em equipe.
-              Estou construindo minha trajetória em tecnologia por meio dos estudos e de projetos práticos.
-            </p>
+            <p>Sou tecnóloga em Análise e Desenvolvimento de Sistemas pela Anhanguera e estou em transição de carreira para a tecnologia. Tenho 11 anos de experiência como técnica de enfermagem, com atuação em hospitais como Santa Catarina, HCor e Rede D’Or São Luiz.</p>
+            <p>Essa trajetória fortaleceu minha organização, atenção aos detalhes, comunicação e trabalho em equipe.</p>
+            <p>Hoje, meu foco é a análise de sistemas e o desenvolvimento back-end com Java e Spring Boot. Tenho conhecimentos em requisitos, regras de negócio, SQL e modelagem de dados.</p>
+            <p>Também realizei um projeto freelancer pela 99Freelas, com foco na manutenção da sacola de compras de uma loja virtual em WordPress e WooCommerce.</p>
           </div>
-
+          <div class="panel">
+            <h3>Tecnologias e conhecimentos</h3>
+            <div class="tags">
+              <span>Java</span><span>Spring Boot</span><span>SQL</span><span>PostgreSQL</span><span>Oracle · estudos</span><span>APIs REST</span><span>Node.js</span><span>TypeScript</span><span>Docker</span><span>Git</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-
-    <section id="habilidades">
+    <section class="section projects" id="projetos">
       <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">02 · Habilidades</div>
-          <h2>Tecnologias organizadas por contexto.</h2>
-          <p>Conhecimentos e ferramentas que utilizo ou estou estudando.</p>
-        </div>
-
-        <div class="skill-grid">
-          <article class="skill-card"><h3>Back-end e lógica</h3><p>Node.js, TypeScript, APIs REST e programação orientada a objetos.</p></article>
-          <article class="skill-card"><h3>Em estudo</h3><p>Java e Oracle Database.</p></article>
-          <article class="skill-card"><h3>Ecossistema JavaScript</h3><p>JavaScript e bibliotecas para desenvolvimento web.</p></article>
-          <article class="skill-card"><h3>Frontend</h3><p>HTML5, CSS, Sass e Bootstrap.</p></article>
-          <article class="skill-card"><h3>Dados</h3><p>SQL, Microsoft Power BI e criação de dashboards.</p></article>
-          <article class="skill-card"><h3>CMS e suporte</h3><p>WordPress e suporte técnico.</p></article>
-          <article class="skill-card"><h3>Inteligência artificial</h3><p>Utilizo ferramentas de IA, como ChatGPT e GitHub Copilot, como apoio aos estudos, à pesquisa e ao desenvolvimento dos meus projetos.</p></article>
-          <article class="skill-card"><h3>Competências</h3><p>Comunicação, trabalho em equipe e resolução de problemas.</p></article>
-        </div>
+        <div class="section-title"><span>02 / PORTFÓLIO</span><h2>Projetos em destaque</h2></div>
+        <p class="section-intro">Explore os projetos e clique nas imagens para ampliar.</p>
+        <div class="project-grid" id="project-grid"></div>
+        <noscript>Ative o JavaScript para visualizar a galeria de projetos.</noscript>
       </div>
     </section>
-
-    <section id="projetos">
+    <section class="section testimonial" id="depoimento">
       <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">03 · Projetos</div>
-          <h2>Projetos em destaque</h2>
-          <p>Uma seleção de projetos práticos em back-end, Java e desenvolvimento web.</p>
-        </div>
-
-        <div class="projects">
-          <article class="project project--featured">
-            <img class="project-image" src="assets/imagens/ilustracao-url-shortener.svg" alt="Ilustração da API de encurtamento de URLs" loading="lazy" />
-            <div class="project-top"><h3>Fastify URL Shortener</h3><span aria-hidden="true">↗</span></div>
-            <p>API REST para criar links curtos, listar registros, redirecionar para as URLs originais e excluir links.</p>
-            <div class="tag-row"><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">Fastify</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span></div>
-            <div class="project-actions"><a href="https://github.com/Daniela912-del/fastify-url-shortener" target="_blank" rel="noreferrer">GitHub</a></div>
-          </article>
-
-          <article class="project project--featured">
-            <img class="project-image" src="assets/imagens/pet-shop-website-nine.vercel.app.jpeg" alt="Captura de tela da demonstração web da máquina de banho para pets" loading="lazy" />
-            <div class="project-top"><h3>Pet Shop — Máquina de Banho</h3><span aria-hidden="true">↗</span></div>
-            <p>Simulação em Java de uma máquina de banho para pets, acompanhada por uma demonstração web interativa e responsiva.</p>
-            <div class="tag-row"><span class="tag">Java</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-            <div class="project-actions">
-              <a href="https://pet-shop-website-nine.vercel.app" target="_blank" rel="noreferrer">Ver demonstração</a>
-              <a href="https://github.com/Daniela912-del/Pet-Shop-Dio" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
-
-          <article class="project project--featured">
-            <img class="project-image" src="assets/imagens/CUMPO.jpeg" alt="Captura de tela do projeto Java de gerenciamento de cupons" loading="lazy" />
-            <div class="project-top"><h3>Envio de Cupons em Java</h3><span aria-hidden="true">↗</span></div>
-            <p>Simulação de envio de cupons por diferentes canais, explorando interfaces, polimorfismo, records e expressões lambda.</p>
-            <div class="tag-row"><span class="tag">Java</span><span class="tag">POO</span><span class="tag">Interfaces</span><span class="tag">Em construção</span></div>
-            <div class="project-actions"><a href="https://github.com/Daniela912-del/Java-envio-de-cupons" target="_blank" rel="noreferrer">GitHub</a></div>
-          </article>
-
-          <article class="project project--featured">
-            <img class="project-image" src="assets/imagens/estacionamento.jpeg" alt="Captura de tela do sistema de gerenciamento de estacionamento" loading="lazy" />
-            <div class="project-top"><h3>Sistema de Estacionamento</h3><span aria-hidden="true">↗</span></div>
-            <p>Aplicação web para cadastrar veículos, controlar entradas e saídas e acompanhar em tempo real a ocupação das vagas.</p>
-            <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">DOM</span><span class="tag">CSS responsivo</span></div>
-            <div class="project-actions">
-              <a href="https://sistema-de-estacionamento-rggd.vercel.app" target="_blank" rel="noreferrer">Ver demonstração</a>
-              <a href="https://github.com/Daniela912-del/sistema-de-estacionamento-" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
-
-          <article class="project">
-            <img class="project-image" src="assets/imagens/ilustracao-ingressos-cinema.svg" alt="Ilustração de ingressos para cinema" loading="lazy" />
-            <div class="project-top"><h3>Sistema de Ingressos para Cinema</h3><span aria-hidden="true">↗</span></div>
-            <p>Aplicação Java para venda de ingressos nas modalidades inteira, meia-entrada e familiar, com regras de desconto e conceitos de orientação a objetos.</p>
-            <div class="tag-row"><span class="tag">Java</span><span class="tag">POO</span><span class="tag">Em construção</span></div>
-            <div class="project-actions"><a href="https://github.com/Daniela912-del/SistemaIngressosCinema" target="_blank" rel="noreferrer">GitHub</a></div>
-          </article>
-
-          <article class="project">
-            <img class="project-image" src="assets/imagens/ilustracao-reserva-mesas.svg" alt="Ilustração de uma reserva de mesa em restaurante" loading="lazy" />
-            <div class="project-top"><h3>Sistema de Reserva de Mesas</h3><span aria-hidden="true">↗</span></div>
-            <p>Projeto Java para simular reservas de mesas em restaurantes, aplicando coleções, estruturas condicionais e laços de repetição.</p>
-            <div class="tag-row"><span class="tag">Java</span><span class="tag">Em construção</span></div>
-            <div class="project-actions"><a href="https://github.com/Daniela912-del/Sistema-de-Reserva-de-Mesas" target="_blank" rel="noreferrer">GitHub</a></div>
-          </article>
-
-          <article class="project project--featured">
-            <img class="project-image" src="assets/imagens/ilustracao-newsletter.svg" alt="Ilustração de cadastro de e-mail para newsletter" loading="lazy" />
-            <div class="project-top"><h3>Newsletter — Node.js + Express + EJS</h3><span aria-hidden="true">↗</span></div>
-            <p>Aplicação que simula o cadastro de usuários em uma newsletter, com visualização e exclusão dos endereços de e-mail cadastrados.</p>
-            <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">EJS</span><span class="tag">JavaScript</span></div>
-            <div class="project-actions"><a href="https://github.com/Daniela912-del/Newsletter---Node.js-Express-EJS" target="_blank" rel="noreferrer">GitHub</a></div>
-          </article>
-
-          <article class="project">
-            <img class="project-image" src="assets/cafe/cardpiodigira.vercel.app.jpeg" alt="Captura de tela do cardápio digital da cafeteria Graniatta Café" loading="lazy" />
-            <div class="project-top"><h3>Cardápio Digital</h3><span aria-hidden="true">↗</span></div>
-            <p>Landing page responsiva para um café, com destaque para o especial do dia, apresentação de lanches e bebidas e uma proposta visual moderna.</p>
-            <div class="tag-row"><span class="tag">Em construção</span></div>
-            <div class="project-actions">
-              <a href="https://cardpiodigira.vercel.app/" target="_blank" rel="noreferrer">Ver demonstração</a>
-              <a href="https://github.com/Daniela912-del/Card-pio-_digital_interativo-" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
-
-          <article class="project">
-            <img class="project-image" src="assets/imagens/Captura de tela_6-11-2026_1060_site-para-casa-de-repouso.vercel.app.jpeg" alt="Captura de tela do site Casa de Repouso Viver Bem" loading="lazy" />
-            <div class="project-top"><h3>Casa Viver Bem</h3><span aria-hidden="true">↗</span></div>
-            <p>Site institucional responsivo para uma casa de repouso, com navegação suave, componentes interativos e foco na experiência em dispositivos móveis.</p>
-            <div class="tag-row"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap 5</span></div>
-            <div class="project-actions">
-              <a href="https://site-para-casa-de-repouso.vercel.app/" target="_blank" rel="noreferrer">Ver demonstração</a>
-              <a href="https://github.com/Daniela912-del/Site-para-casa-de-repouso" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
-
-          <article class="project">
-            <img class="project-image" src="assets/imagens/Captura de tela_9-11-2026_82912_meu-primeiro-formul-rio-funcional.vercel.app.jpeg" alt="Captura de tela do projeto Formulário Funcional" loading="lazy" />
-            <div class="project-top"><h3>Formulário Funcional</h3><span aria-hidden="true">↗</span></div>
-            <p>Aplicação de cadastro responsiva com validação de campos, envio de dados por e-mail e páginas de sucesso e erro.</p>
-            <div class="tag-row"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">FormSubmit</span></div>
-            <div class="project-actions">
-              <a href="https://meu-primeiro-formul-rio-funcional.vercel.app/" target="_blank" rel="noreferrer">Ver demonstração</a>
-              <a href="https://github.com/Daniela912-del/Meu-Primeiro-Formul-rio-Funcional" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
-
-          <article class="project">
-            <img class="project-image" src="assets/imagens/Captura de tela_6-11-2026_93218_escritorio-advocacia-html-css.vercel.app.jpeg" alt="Captura de tela do site Silva e Mendes Advogados" loading="lazy" />
-            <div class="project-top"><h3>Silva &amp; Mendes — Escritório de Advocacia</h3><span aria-hidden="true">↗</span></div>
-            <p>Site institucional responsivo para um escritório de advocacia, com apresentação de serviços, áreas de atuação, equipe, contato e implementação de cookies.</p>
-            <div class="tag-row"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Design responsivo</span></div>
-            <div class="project-actions">
-              <a href="https://escritorio-advocacia-html-css.vercel.app/" target="_blank" rel="noreferrer">Ver demonstração</a>
-              <a href="https://github.com/Daniela912-del/escritorio-advocacia-html-css" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
-        </div>
+        <div class="section-title"><span>03 / EXPERIÊNCIA</span><h2>Depoimento de cliente</h2></div>
+        <figure class="quote-card">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote>A Dani foi incrível! Resolveu meu problema super rápido e me deu toda a assistência necessária. Super indico.</blockquote>
+          <figcaption>Cliente da 99Freelas · Loja virtual<br>
+            <a href="https://www.99freelas.com.br/project/resolver-problema-de-sacola-de-compras-em-site-567984" target="_blank" rel="noopener noreferrer">Ver projeto na 99Freelas ↗</a>
+          </figcaption>
+        </figure>
       </div>
     </section>
-
-    <section id="formacao">
+    <section class="section" id="curriculo">
       <div class="container">
-        <div class="section-head">
-          <div class="section-kicker">04 · Formação</div>
-          <h2>Formação acadêmica e cursos complementares.</h2>
-        </div>
-        <div class="panel timeline">
-          <div class="timeline-item">
-            <div class="timeline-year">2024</div>
-            <div>
-              <h3>Análise e Desenvolvimento de Sistemas</h3>
-              <p>Anhanguera Educacional. Formação com fundamentos de análise de requisitos, UML, POO, estruturas de dados, desenvolvimento web, back-end, Java e SQL.</p>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">2026</div>
-            <div>
-              <h3>Aceleração Randstad — Service Desk</h3>
-              <p>Formação realizada pela DIO em parceria com a Randstad, com foco em atendimento, suporte técnico e resolução de problemas em tecnologia.</p>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">Em andamento</div>
-            <div>
-              <h3>Estudos atuais</h3>
-              <div class="course-list">
-                <div class="course-item"><strong>Java</strong><span>Estudos de programação e desenvolvimento back-end</span></div>
-                <div class="course-item"><strong>Oracle Database</strong><span>Estudos de banco de dados e SQL</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">Complementar</div>
-            <div>
-              <h3>Manutenção de loja virtual</h3>
-              <p>Trabalho freelancer realizado por meio da plataforma 99Freelas, com manutenção e atualização de uma loja virtual em WordPress.</p>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-year">Cursos</div>
-            <div>
-              <h3>Cursos complementares</h3>
-              <div class="course-list">
-                <div class="course-item"><strong>OneBitCode</strong><span>Front-end: HTML5, CSS3, JavaScript, Bootstrap, Git e GitHub</span></div>
-                <div class="course-item"><strong>Udemy</strong><span>Python, SQL e Microsoft Power BI</span></div>
-                <div class="course-item"><strong>Udemy</strong><span>Formação Profissional em WordPress</span></div>
-                <div class="course-item"><strong>DIO + Itaú</strong><span>Desafio Java: Máquina de Banho para Pets</span></div>
-                <div class="course-item"><strong>DIO</strong><span>TypeScript</span></div>
-              </div>
-            </div>
+        <div class="section-title"><span>04 / FORMAÇÃO</span><h2>Currículo</h2></div>
+        <div class="panel">
+          <p>Consulte minha formação e trajetória profissional em PDF.</p>
+          <div class="actions">
+            <a class="button" id="view-cv" href="assets/curriculo-daniela.pdf" target="_blank" rel="noopener">Abrir currículo ↗</a>
+            <a class="button" href="assets/curriculo-daniela.pdf" download="curriculo-daniela.pdf">Baixar PDF ↓</a>
           </div>
         </div>
       </div>
     </section>
-
-    <section id="contato">
-      <div class="container contact">
-        <div class="contact-card">
-          <div class="section-kicker">05 · Contato</div>
-          <h2>Vamos conversar sobre tecnologia, projetos e oportunidades.</h2>
-          <p>Estou disponível para conversar sobre oportunidades e projetos na área de tecnologia.</p>
-          <div class="hero-actions">
-            <a class="btn btn-whatsapp" href="https://wa.me/5511992513139" target="_blank" rel="noreferrer">Falar pelo WhatsApp</a>
-            <a class="btn btn-primary" href="mailto:dannye.menezes@hotmail.com">Enviar e-mail</a>
-            <a class="btn btn-secondary" href="assets/documentos/curriculo-daniela-menezes.pdf" target="_blank" rel="noreferrer">Baixar currículo</a>
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/" target="_blank" rel="noreferrer">Conectar no LinkedIn</a>
-          </div>
-        </div>
-        <div class="contact-links">
-          <a class="contact-link" href="tel:+5511992513139"><small>Telefone</small>(11) 99251-3139</a>
-          <a class="contact-link" href="mailto:dannye.menezes@hotmail.com"><small>E-mail</small>dannye.menezes@hotmail.com</a>
-          <a class="contact-link" href="https://github.com/Daniela912-del" target="_blank" rel="noreferrer"><small>GitHub</small>github.com/Daniela912-del</a>
-          <a class="contact-link" href="https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/" target="_blank" rel="noreferrer"><small>LinkedIn</small>linkedin.com/in/danielamenezesguimarães</a>
+    <section class="section contact" id="contato">
+      <div class="container">
+        <div class="section-title"><span>05 / CONTATO</span><h2>Vamos nos conectar?</h2></div>
+        <p>Busco oportunidades em análise de sistemas e desenvolvimento Java júnior.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/Daniela912-del" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="button" href="https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer>
-    <div class="container footer-inner">
-
-     <div>© 2026 Daniela Menezes Guimarães </div> 
-        <div>Analista de Sistemas Júnior | Tecnologia e Desenvolvimento de Sistemas</div>
-    </div>
-      </footer>
+  <footer><div class="container">Daniela Menezes Guimarães · Portfólio</div></footer>
+  <dialog id="preview" aria-labelledby="preview-title">
+    <div class="dialog-head"><strong id="preview-title"></strong><button class="button" id="close-preview" type="button">Fechar ×</button></div>
+    <img id="preview-image" alt="">
+  </dialog>
 </body>
 </html>
