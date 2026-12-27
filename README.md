@@ -1,50 +1,120 @@
-# Portfólio Daniela Menezes Guimarães
+# 💙 Portfólio Daniela Menezes Guimarães
 
-Portfólio profissional de Daniela Menezes Guimarães, tecnóloga em Análise e Desenvolvimento de Sistemas, com foco em análise de sistemas e desenvolvimento back-end.
+### 📊 Analista de Sistemas Júnior | ☕ Desenvolvedora Java Júnior
 
-## Sobre o site
+![HTML5](https://img.shields.io/badge/HTML5-2563EB?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-2563EB?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=for-the-badge&logo=javascript&logoColor=white)
 
-O portfólio apresenta minha trajetória, competências, projetos pessoais e experiência freelancer. Inclui minha foto, depoimento de cliente, currículo em PDF e links para GitHub e LinkedIn.
+---
 
-## Tecnologias do portfólio
+## 📌 Sobre o Portfólio
+
+Este portfólio apresenta minha trajetória profissional, meus conhecimentos em tecnologia e os projetos que desenvolvi durante minha transição de carreira.
+
+Sou tecnóloga em Análise e Desenvolvimento de Sistemas pela Anhanguera e possuo 11 anos de experiência como técnica de enfermagem, com atuação em hospitais como Santa Catarina, HCor e Rede D’Or São Luiz.
+
+Atualmente, busco oportunidades como Analista de Sistemas Júnior ou Desenvolvedora Java Júnior.
+
+---
+
+## 🛠️ Tecnologias do Portfólio
 
 - HTML5
-- CSS3 responsivo
+- CSS3
 - JavaScript
+- CSS 3D
+- Design responsivo
 
-## Projetos apresentados
+---
 
-- Sistema de Envio de Cupons Promocionais
-- Sistema de Reserva de Mesas · Bella Massa
-- URL Shortener
-- Cardápio Digital · Graniatta Café
-- Site para Casa de Repouso
-- Site Institucional para Escritório de Advocacia
-- Manutenção de Loja Virtual · WordPress e WooCommerce
+## ✨ Funcionalidades
 
-## Como abrir
+- Foto de apresentação profissional
+- Moldura interativa com efeitos 3D
+- Layout responsivo
+- Galeria de projetos
+- Imagens ampliáveis
+- Depoimento de cliente
+- Currículo em PDF
+- Links para GitHub e LinkedIn
 
-1. Extraia os arquivos do projeto.
-2. Abra a pasta no IntelliJ IDEA ou em outro editor.
-3. Abra o arquivo `index.html` no navegador.
+---
 
-O site funciona localmente sem instalação de dependências.
+## 🚀 Projetos Apresentados
 
-## Estrutura
+- ☕ Sistema de Envio de Cupons Promocionais
+- 🍽️ Sistema de Reserva de Mesas · Bella Massa
+- 🔗 URL Shortener
+- ☕ Cardápio Digital · Graniatta Café
+- 🏡 Site para Casa de Repouso
+- ⚖️ Site Institucional para Escritório de Advocacia
+- 🛒 Manutenção de Loja Virtual · WordPress e WooCommerce
+
+---
+
+## 📂 Estrutura do Projeto
 
 ```text
-index.html             Página principal
-styles.css             Estilos e adaptação às telas
-app.js                 Galeria e interações
-daniela.jpg            Foto de apresentação
-assets/                Capturas dos projetos e currículo PDF
+portfolio-daniela/
+├── index.html
+├── styles.css
+├── app.js
+├── daniela.jpg
+├── README.md
+└── assets/
+    ├── cupons.jpeg
+    ├── bella-massa.jpeg
+    ├── cafe.jpeg
+    ├── casa-repouso.jpeg
+    ├── advocacia.jpeg
+    └── curriculo-daniela.pdf
 ```
 
-## Publicação
+---
 
-O projeto pode ser publicado como site estático no GitHub Pages. Envie os arquivos para um repositório e, em **Settings → Pages**, selecione a publicação a partir de uma branch e a pasta raiz.
+## ▶️ Como Executar
 
-## Contato
+1. Baixe ou clone este repositório.
+2. Abra a pasta no IntelliJ IDEA.
+3. Abra o arquivo `index.html` no navegador.
 
-- [GitHub](https://github.com/Daniela912-del)
-- [LinkedIn](https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/)
+O portfólio funciona sem instalação de dependências.
+
+---
+
+## 🌐 Publicação
+
+O projeto pode ser publicado gratuitamente pelo GitHub Pages.
+
+No repositório, acesse **Settings → Pages**, selecione a branch principal e a pasta raiz.
+
+---
+
+## 💼 Tecnologias e Conhecimentos
+
+![Java](https://img.shields.io/badge/Java-2563EB?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-2563EB?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2563EB?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2563EB?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2563EB?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## 📬 Conecte-se Comigo
+
+[![GitHub](https://img.shields.io/badge/GitHub-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daniela912-del)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielamenezesguimar%C3%A3es/)
+
+---
+
+<div align="center">
+
+### 💙 Daniela Menezes Guimarães
+
+**Análise de Sistemas | Java | Spring Boot | SQL**
+
+Obrigada pela visita!
+
+</div>
