@@ -78,6 +78,9 @@ button.project-visual:hover img, button.project-visual:focus-visible img { trans
 .quote-card blockquote { margin: 8px 0 18px; font: 400 clamp(20px, 2.5vw, 29px)/1.45 Georgia, serif; }
 .quote-card figcaption { color: var(--muted); font-size: 14px; }
 .quote-card a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.whatsapp-float { position: fixed; right: 24px; bottom: 24px; z-index: 9; display: grid; width: 58px; height: 58px; place-items: center; border: 2px solid white; border-radius: 50%; background: #25d366; color: white; box-shadow: 0 4px 14px #18243a40; transition: transform .2s, background .2s; }
+.whatsapp-float:hover { transform: translateY(-3px); background: #1ebe5d; }
+.whatsapp-float svg { width: 32px; height: 32px; fill: currentColor; }
 dialog { width: min(94vw, 1100px); max-height: 94vh; padding: 12px; border: 1px solid #7180a8; border-radius: var(--radius); background: var(--paper); color: var(--ink); }
 dialog::backdrop { background: #101a31c9; backdrop-filter: blur(4px); }
 .dialog-head { position: sticky; top: -12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 2px; background: var(--paper); }
@@ -89,12 +92,17 @@ footer { padding: 20px 0; color: var(--muted); font-size: 14px; border-top: 1px 
   .portrait-stage { height: 330px; }
 }
 @media (max-width: 650px) {
-  .header-inner { flex-wrap: wrap; gap: 8px; padding-block: 10px; }
-  nav { width: 100%; justify-content: space-between; gap: 8px; font-size: 13px; }
-  section { scroll-margin-top: 110px; }
+  .header-inner { min-height: 60px; }
+  nav { position: fixed; inset: auto 0 0; z-index: 10; width: 100%; justify-content: space-around; gap: 0; padding: 8px 4% calc(8px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: #f5f2ebf2; backdrop-filter: blur(12px); font-size: 12px; }
+  nav a { flex: 1; padding: 7px 2px; text-align: center; }
+  body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+  .whatsapp-float { right: 16px; bottom: calc(76px + env(safe-area-inset-bottom)); }
+  section { scroll-margin-top: 72px; }
   .hero-layout, .project-grid { grid-template-columns: 1fr; }
   .hero-layout { padding-block: 36px; gap: 28px; }
-  .portrait-stage { height: 310px; }
+  .portrait-stage { height: clamp(230px, 68vw, 280px); }
+  .portrait { width: min(60%, 210px); aspect-ratio: 1; border-radius: 50%; transform: none; }
+  .portrait img { object-position: center 28%; border-radius: 50%; }
   .project-visual { height: 205px; }
   .project-grid { gap: 28px; }
 }
